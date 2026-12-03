@@ -397,6 +397,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 | [0287-find-the-duplicate-number](https://github.com/ishan15-jpg/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0455-assign-cookies](https://github.com/ishan15-jpg/DSA/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/ishan15-jpg/DSA/tree/master/0567-permutation-in-string) |
+| [0647-palindromic-substrings](https://github.com/ishan15-jpg/DSA/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/ishan15-jpg/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/ishan15-jpg/DSA/tree/master/0763-partition-labels) |
 | [0844-backspace-string-compare](https://github.com/ishan15-jpg/DSA/tree/master/0844-backspace-string-compare) |
@@ -434,6 +435,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 | [0316-remove-duplicate-letters](https://github.com/ishan15-jpg/DSA/tree/master/0316-remove-duplicate-letters) |
 | [0424-longest-repeating-character-replacement](https://github.com/ishan15-jpg/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/ishan15-jpg/DSA/tree/master/0567-permutation-in-string) |
+| [0647-palindromic-substrings](https://github.com/ishan15-jpg/DSA/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/ishan15-jpg/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/ishan15-jpg/DSA/tree/master/0763-partition-labels) |
 | [0844-backspace-string-compare](https://github.com/ishan15-jpg/DSA/tree/master/0844-backspace-string-compare) |
@@ -551,6 +553,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 | [0213-house-robber-ii](https://github.com/ishan15-jpg/DSA/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/ishan15-jpg/DSA/tree/master/0338-counting-bits) |
 | [0435-non-overlapping-intervals](https://github.com/ishan15-jpg/DSA/tree/master/0435-non-overlapping-intervals) |
+| [0647-palindromic-substrings](https://github.com/ishan15-jpg/DSA/tree/master/0647-palindromic-substrings) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/ishan15-jpg/DSA/tree/master/0871-minimum-number-of-refueling-stops) |
 ## Linked List
 |  |
