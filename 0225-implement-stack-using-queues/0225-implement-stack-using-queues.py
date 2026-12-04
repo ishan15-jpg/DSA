@@ -6,13 +6,13 @@ class MyStack:
         self.__primary.append(x)
 
     def pop(self) -> int:
-        temp: list[int] = []
-        while len(self.__primary) > 1:
-            temp.append(self.__primary.pop(0))
+        i = 0
+        while self.__primary and i != len(self.__primary)-1:
+            self.__primary.append(self.__primary.pop(0))
+            i += 1
         res = self.__primary.pop(0)
-        while temp:
-            self.__primary.append(temp.pop(0))
-        return res
+        i = 0
+        return res 
 
     def top(self) -> int:
         res: int = self.pop()
