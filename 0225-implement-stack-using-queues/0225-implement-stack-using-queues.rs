@@ -19,19 +19,12 @@ impl MyStack {
     }
     
     fn pop(&mut self) -> i32 {
-        let mut temp: VecDeque<i32> = VecDeque::new();
-        while self.primary.len() > 1 {
+        for _ in 0..self.primary.len()-1 {
             if let Some(item) = self.primary.pop_front() {
-                temp.push_back(item);
+                self.primary.push_back(item);
             }
         }
-        let mut res = self.primary.pop_front().unwrap();
-        if let Some(item) = self.primary.pop_front(){
-            res = item; 
-        }
-        while let Some(item) = temp.pop_front() {
-            self.primary.push_back(item);
-        }
+        let res: i32 = self.primary.pop_front().unwrap();
         res
     }
     
