@@ -1,6 +1,6 @@
 class TrieNode:
     def __init__(self):
-        self.characters = {}
+        self.children: dict[int,TrieNode] = { c:None for c in range(26) }
         self.is_terminal = False
 
 class Trie:
@@ -8,32 +8,34 @@ class Trie:
         self.root = TrieNode()
 
     def insert(self, word: str) -> None:
-        cur = self.root
-        while word: 
-            c = word[0]
-            if c not in cur.characters:
-                cur.characters[c] = TrieNode()
-            cur = cur.characters[c]
-            word = word[1:]
-        cur.is_terminal = True
+        def insert_util(word: str, root: TrieNode) -> None:
+            if not word: 
+                root.is_terminal = True
+                return
+            idx = ord(word[0]) - ord('a')
+            if not root.children[idx]:
+                root.children[idx] = TrieNode()
+            insert_util(word[1:], root.children[idx])
+        insert_util(word, self.root)
 
     def search(self, word: str) -> bool:
-        cur = self.root
-        while word:
-            c = word[0]
-            if c not in cur.characters: return False
-            cur = cur.characters[c]
-            word = word[1:]
-        return cur.is_terminal
+        def search_util(word: str, root: TrieNode) -> bool:
+            if not word: return root.is_terminal
+            idx = ord(word[0]) - ord('a')
+            if not root.children[idx]:
+                return False
+            return search_util(word[1:], root.children[idx])
+        return search_util(word, self.root)
 
     def startsWith(self, prefix: str) -> bool:
-        cur = self.root
-        while prefix:
-            p = prefix[0]
-            if p not in cur.characters: return False
-            cur = cur.characters[p]
-            prefix = prefix[1:]
-        return True
+        def util(prefix: str, root: TrieNode) -> bool:
+            if not prefix: return True
+            idx = ord(prefix[0]) - ord('a')
+            if not root.children[idx]:
+                return False
+            return util(prefix[1:], root.children[idx])
+        return util(prefix, self.root)
+
 
 # Your Trie object will be instantiated and called as such:
 # obj = Trie()
