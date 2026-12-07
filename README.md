@@ -115,6 +115,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 | [0057-insert-interval](https://github.com/ishan15-jpg/DSA/tree/master/0057-insert-interval) |
 | [0073-set-matrix-zeroes](https://github.com/ishan15-jpg/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/ishan15-jpg/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/ishan15-jpg/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/ishan15-jpg/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/ishan15-jpg/DSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ishan15-jpg/DSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -365,6 +366,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 | [0015-3sum](https://github.com/ishan15-jpg/DSA/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/ishan15-jpg/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/ishan15-jpg/DSA/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/ishan15-jpg/DSA/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ishan15-jpg/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/ishan15-jpg/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ishan15-jpg/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -394,6 +396,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 | [0015-3sum](https://github.com/ishan15-jpg/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ishan15-jpg/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/ishan15-jpg/DSA/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/ishan15-jpg/DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/ishan15-jpg/DSA/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/ishan15-jpg/DSA/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ishan15-jpg/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -662,6 +665,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/ishan15-jpg/DSA/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/ishan15-jpg/DSA/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/ishan15-jpg/DSA/tree/master/0455-assign-cookies) |
 ## Timsort
 |  |
@@ -711,4 +715,8 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ishan15-jpg/DSA/tree/master/0912-sort-an-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ishan15-jpg/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
