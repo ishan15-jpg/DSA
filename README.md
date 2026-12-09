@@ -165,6 +165,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 | [0912-sort-an-array](https://github.com/ishan15-jpg/DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/ishan15-jpg/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/ishan15-jpg/DSA/tree/master/0994-rotting-oranges) |
+| [0997-find-the-town-judge](https://github.com/ishan15-jpg/DSA/tree/master/0997-find-the-town-judge) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ishan15-jpg/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1029-two-city-scheduling](https://github.com/ishan15-jpg/DSA/tree/master/1029-two-city-scheduling) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ishan15-jpg/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -199,6 +200,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 | [0621-task-scheduler](https://github.com/ishan15-jpg/DSA/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/ishan15-jpg/DSA/tree/master/0763-partition-labels) |
 | [0981-time-based-key-value-store](https://github.com/ishan15-jpg/DSA/tree/master/0981-time-based-key-value-store) |
+| [0997-find-the-town-judge](https://github.com/ishan15-jpg/DSA/tree/master/0997-find-the-town-judge) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ishan15-jpg/DSA/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1748-sum-of-unique-elements](https://github.com/ishan15-jpg/DSA/tree/master/1748-sum-of-unique-elements) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/ishan15-jpg/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -593,6 +595,7 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 | [0133-clone-graph](https://github.com/ishan15-jpg/DSA/tree/master/0133-clone-graph) |
 | [0210-course-schedule-ii](https://github.com/ishan15-jpg/DSA/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/ishan15-jpg/DSA/tree/master/0684-redundant-connection) |
+| [0997-find-the-town-judge](https://github.com/ishan15-jpg/DSA/tree/master/0997-find-the-town-judge) |
 ## Topological Sort
 |  |
 | ------- |
