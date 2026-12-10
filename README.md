@@ -722,4 +722,8 @@ I'm a passionate software engineer with a strong foundation in Data Structures &
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ishan15-jpg/DSA/tree/master/0075-sort-colors) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/ishan15-jpg/DSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
