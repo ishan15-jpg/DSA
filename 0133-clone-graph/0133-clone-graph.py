@@ -9,15 +9,16 @@ class Node:
 from typing import Optional
 class Solution:
     def cloneGraph(self, node: Optional['Node']) -> Optional['Node']:
-        if not node: return None
-        new_root = Node(val=node.val)
-        mp = {node:new_root}
-        queue = deque([node])
-        while queue:
-            curr = queue.popleft()
-            for neighbor in curr.neighbors:
-                if neighbor not in mp:
-                    mp[neighbor] = Node(val=neighbor.val)
-                    queue.append(neighbor)
-                mp[curr].neighbors.append(mp[neighbor])
-        return new_root
+        mp = {}
+        def dfs(node: Optional[Node]) -> Optional[Node]:
+            if node is None: 
+                return None
+            if node in mp:
+                return mp[node]
+            clone = Node(node.val)
+            mp[node] = clone
+            for neighbor in node.neighbors:
+                clone.neighbors.append(dfs(neighbor))
+            return clone
+        dfs(node)
+        return dfs(node)
