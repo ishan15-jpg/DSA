@@ -18,47 +18,43 @@ struct Trie {
     root: TrieNode
 }
 
-
-/** 
- * `&self` means the method takes an immutable reference.
- * If you need a mutable reference, change it to `&mut self` instead.
- */
 impl Trie {
+
     fn new() -> Self {
-        Trie {
+        Trie{
             root: TrieNode::new()
         }
     }
     
     fn insert(&mut self, word: String) {
-        fn util(word: &[u8], root: &mut TrieNode) {
+        fn util(root: &mut TrieNode, word: &[u8]){
             if word.is_empty() {
                 root.is_terminal = true;
                 return;
             }
             let idx: u8 = word[0] - b'a';
             let child: &mut TrieNode = root.children.entry(idx).or_insert_with(TrieNode::new);
-            util(&word[1..], child);
+            util(child, &word[1..]);
         }
-        util(word.as_bytes(), &mut self.root);
+        util(&mut self.root, word.as_bytes());
     }
     
     fn search(&self, word: String) -> bool {
-        fn search_util(word: &[u8], root: &TrieNode) -> bool {
+        fn util(root: &TrieNode, word: &[u8]) -> bool {
             if word.is_empty() {
-                return root.is_terminal == true;
+                return root.is_terminal;
             }
             let idx: u8 = word[0] - b'a';
             if root.children.get(&idx).is_none() {
                 return false;
             }
-            search_util(&word[1..], &root.children.get(&idx).unwrap())
+            util(&root.children.get(&idx).unwrap(), &word[1..])
         }
-        search_util(word.as_bytes(), &self.root)
+        util(&self.root, word.as_bytes())
     }
     
     fn starts_with(&self, prefix: String) -> bool {
-        fn util(prefix: &[u8], root: &TrieNode) -> bool {
+        fn util(root: &TrieNode, prefix: &[u8]) -> bool {
             if prefix.is_empty() {
                 return true;
             }
@@ -66,9 +62,9 @@ impl Trie {
             if root.children.get(&idx).is_none() {
                 return false;
             }
-            util(&prefix[1..], &root.children.get(&idx).unwrap())
+            util(&root.children.get(&idx).unwrap(), &prefix[1..])
         }
-        util(prefix.as_bytes(), &self.root)
+        util(&self.root, prefix.as_bytes())
     }
 }
 
